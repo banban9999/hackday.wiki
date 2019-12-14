@@ -1,6 +1,9 @@
+# Requirement
 以下は12/14時点の内容になります
 開発環境：Mac
+使用端末: Oculas Go 
 
+# How to setup
 [Unityのページ](https://store.unity.com/ja/#plans-individual)にアクセスして、ダウンロードします。
 
 Oculus GoをUnityと組み合わせるため、
@@ -12,3 +15,5 @@ Oculus GoをUnityと組み合わせるため、
 [はじめてのOculus Quest 開発 with Unity](https://qiita.com/Ichitar0/items/42efd6d153bbd175de1c#unity%E5%81%B4%E3%81%AE%E8%A8%AD%E5%AE%9A)
 
 
+# Note
+OculusはOculus Quest, Oculus Rift S, Oculus Goの3種類がある。違いは[このページ](https://www.moguravr.com/oculus-rift-s-quest-go/)参照
