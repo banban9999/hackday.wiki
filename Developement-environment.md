@@ -10,6 +10,11 @@ Oculus GoをUnityと組み合わせるため、
 [Oculus Integration](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022)をインストールする
 なお、途中で「Open in Unity」を選択すること。また、ダウンロードの後、手動でimportボタンをクリックすること
 
+また、今回はOculus Goを使用するため、下記が必要になると思われる
+- [Preparing for Android Development](https://developer.oculus.com/documentation/unity/latest/concepts/unity-mobileprep/)
+- [Device Setup - Oculus Go](https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-device-setup-go/)
+
+
 [Tutorial: Build Your First VR App](https://developer.oculus.com/documentation/unity/latest/concepts/unity-tutorial/)
 
 [はじめてのOculus Quest 開発 with Unity](https://qiita.com/Ichitar0/items/42efd6d153bbd175de1c#unity%E5%81%B4%E3%81%AE%E8%A8%AD%E5%AE%9A)
