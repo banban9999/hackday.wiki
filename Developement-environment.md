@@ -21,10 +21,12 @@ Oculus GoをUnityと組み合わせるため、
 
 [はじめてのOculus Quest 開発 with Unity](https://qiita.com/Ichitar0/items/42efd6d153bbd175de1c#unity%E5%81%B4%E3%81%AE%E8%A8%AD%E5%AE%9A)
 
-
-
 # Unity API
 [ScriptReference](https://docs.unity3d.com/ScriptReference/)
+
+
+# TroubeShooting
+[【Unity】プロジェクトをOculus Go用にビルドするまでに個人的に詰まったところまとめ](https://qiita.com/riekure/items/e26b2fa93cfc56ca5da4)
 
 # Note
 OculusはOculus Quest, Oculus Rift S, Oculus Goの3種類がある。違いは[このページ](https://www.moguravr.com/oculus-rift-s-quest-go/)参照
