@@ -24,6 +24,7 @@ Oculus GoをUnityと組み合わせるため、
 # Unity API
 [ScriptReference](https://docs.unity3d.com/ScriptReference/)
 
+[ScriptReference(日本語)](https://docs.unity3d.com/ja/2017.4/ScriptReference/Transform.html)
 
 # TroubeShooting
 下記が参考になる
