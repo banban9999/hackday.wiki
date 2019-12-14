@@ -3,4 +3,8 @@
 
 [Unityのページ](https://store.unity.com/ja/#plans-individual)にアクセスして、ダウンロードします。
 
+Oculus GoをUnityと組み合わせるため、
+[Oculus Integration](https://assetstore.unity.com/packages/tools/integration/oculus-integration-82022)をインストールする
+
+
 
