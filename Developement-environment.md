@@ -14,8 +14,8 @@ Oculus GoをUnityと組み合わせるため、
 - [Preparing for Android Development](https://developer.oculus.com/documentation/unity/latest/concepts/unity-mobileprep/)
 - [Device Setup - Oculus Go](https://developer.oculus.com/documentation/mobilesdk/latest/concepts/mobile-device-setup-go/)
 
-
-[Tutorial: Build Your First VR App](https://developer.oculus.com/documentation/unity/latest/concepts/unity-tutorial/)
+下記の`Build Your Simple Application`セクションで実際のVR Appを作成できる
+- [Tutorial: Build Your First VR App](https://developer.oculus.com/documentation/unity/latest/concepts/unity-tutorial/)
 
 [はじめてのOculus Quest 開発 with Unity](https://qiita.com/Ichitar0/items/42efd6d153bbd175de1c#unity%E5%81%B4%E3%81%AE%E8%A8%AD%E5%AE%9A)
 
