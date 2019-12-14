@@ -26,6 +26,9 @@ Oculus GoをUnityと組み合わせるため、
 
 
 # TroubeShooting
+下記が参考になる
+
+
 [【Unity】プロジェクトをOculus Go用にビルドするまでに個人的に詰まったところまとめ](https://qiita.com/riekure/items/e26b2fa93cfc56ca5da4)
 
 # Note
