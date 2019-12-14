@@ -17,7 +17,7 @@ Oculus GoをUnityと組み合わせるため、
 
 下記の`Build Your Simple Application`セクションで実際のVR Appを作成できる
 - [Tutorial: Build Your First VR App](https://developer.oculus.com/documentation/unity/latest/concepts/unity-tutorial/)
-  - Part 2: Add a control script to your Player: speedを1にするする必要がある
+  - `Part 2: Add a control script to your Player`: speedを1にするする必要がある
 
 [はじめてのOculus Quest 開発 with Unity](https://qiita.com/Ichitar0/items/42efd6d153bbd175de1c#unity%E5%81%B4%E3%81%AE%E8%A8%AD%E5%AE%9A)
 
